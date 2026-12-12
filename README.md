@@ -13,7 +13,7 @@ The build log for our parent-and-kid electronics project. It's a Jekyll site tha
 2. Click the ✏️ pencil to edit.
 3. At the top, change `status: upcoming` to `status: posted`. On the `# date:` line, delete the `# ` at the start and put in the real date.
 4. Replace the sample sentences under each heading with your own words.
-5. Optional photo: upload it to `assets/photos/` (**hands and the pet only, no faces**), then set `photo: /assets/photos/s01.jpg`.
+5. Optional photos: upload them to `assets/photos/` (**hands and the pet only, no faces**). Then, under `photos:`, add one line per photo, like `  - /assets/photos/s01-1.jpg`.
 6. Click **Commit changes**. The site updates in about a minute.
 
 A grown-up reads every recap before it's posted. Never write real names, your school, your neighborhood or what you look like.
@@ -22,4 +22,4 @@ A grown-up reads every recap before it's posted. Never write real names, your sc
 - `index.html`: the project home page
 - `_sessions/`: the 12 recaps, one file per session
 - `downloads/`: the teacher's guide, the workbook PDF and the 3D files
-- `assets/`: styles, the cat preview image and photos
+- `assets/`: styles, Blip the pixel cat and photos
