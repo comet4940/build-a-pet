@@ -21,12 +21,12 @@ layout: default
 </table>
 
 <h2 id="sessions">The 12 sessions</h2>
-{% assign parts = "Bring it to life|Make it yours" | split: "|" %}
+{% assign parts = "Bring it to life|Make it yours|Extra fun" | split: "|" %}
 {% for part in parts %}{% assign pn = forloop.index %}
-<h3>Part {{ pn }} · {{ part }}</h3>
+<h3>{% if pn == 3 %}Bonus · {{ part }}{% else %}Part {{ pn }} · {{ part }}{% endif %}</h3>
 <ul class="cards">
 {% for s in site.sessions %}{% if s.part == pn %}
-<li class="{{ s.status }}"><span class="n">Session {{ s.session }}</span>
+<li class="{{ s.status }}"><span class="n">{% if s.bonus %}Bonus{% else %}Session {{ s.session }}{% endif %}</span>
 <a class="t" href="{{ s.url | relative_url }}">{{ s.title }}</a>
 <span class="m">{{ s.mission }}</span>{% if s.status == "posted" %} <span class="soon">recap ✓</span>{% endif %}</li>
 {% endif %}{% endfor %}
