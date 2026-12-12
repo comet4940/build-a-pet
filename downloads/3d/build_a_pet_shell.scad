@@ -1,4 +1,4 @@
-// Build-a-Pet shells (cat, dragon, dino, robot) for the M5StickC Plus SE (also fits a Plus2 if you set board_t = 13.5)
+// Build-a-Pet shells (cat, dragon, dino, robot, axolotl, lizard) for the M5StickC Plus SE (also fits a Plus2 if you set board_t = 13.5)
 // A printed "jacket" that the board slides into from the bottom.
 // The board keeps its own plastic case on; nothing is opened.
 //
@@ -16,7 +16,7 @@
 // Render one part at a time by setting `part` below, then F6 and Export as STL.
 
 /* [What to render] */
-part = "cat_shell";    // "cat_shell", "dragon_shell", "dino_shell", "robot_shell", "shell_plain", "fit_test"
+part = "cat_shell";    // "cat_shell", "dragon_shell", "dino_shell", "robot_shell", "axolotl_shell", "lizard_shell", "shell_plain", "fit_test"
 
 /* [Your board, in mm] */
 board_w = 24.0;        // width
@@ -270,9 +270,72 @@ module robot_shell() {
     nubs();
 }
 
+// ---------------- AXOLOTL ----------------
+// three feathery gills on each side of the head, a little tail fin with a keyring loop
+module gill_2d(x0, z0, ang, len) {
+    tip = [x0 + len*cos(ang), z0 + len*sin(ang)];
+    hull() { translate([x0, z0]) circle(r = 2.0); translate(tip) circle(r = 1.3); }
+    for (k = [0.35, 0.6, 0.85]) {          // little frills along the top edge
+        p = [x0 + k*len*cos(ang), z0 + k*len*sin(ang)];
+        translate(p) rotate(ang + 60) translate([0, 0.8]) scale([0.8, 1.4]) circle(r = 1.3);
+    }
+}
+module axolotl_shell() {
+    difference() {
+        union() {
+            body();
+            xz_plate(et) {
+                for (s = [-1, 1]) {
+                    gill_2d(s*(ow/2 - 2), ol - 4,  s > 0 ? 35 : 145, 11);
+                    gill_2d(s*(ow/2 - 2), ol - 9,  s > 0 ? 12 : 168, 11.5);
+                    gill_2d(s*(ow/2 - 2), ol - 14, s > 0 ? -10 : 190, 10);
+                }
+                // tail fin, bottom right, with a keyring loop at the end
+                hull() { translate([ow/2 - 3, 4]) circle(r = 3); translate([ow/2 + 7, 7]) circle(r = 2.5); }
+                hull() { translate([ow/2 + 2, 6.5]) circle(r = 1.2); translate([ow/2 + 7, 12]) circle(r = 1.2); translate([ow/2 + 9, 6]) circle(r = 1.2); }
+                translate([ow/2 + 10, 8]) circle(r = 3.8);
+            }
+            cat_paws();
+        }
+        shell_cuts();
+        keyring_hole(ow/2 + 10, 8);
+    }
+    nubs();
+}
+
+// ---------------- LIZARD ----------------
+// four splayed toe-feet and a long curly tail with a keyring loop
+module foot_2d(s, z, up) {
+    x0 = s*(ow/2 - 2); x1 = s*(ow/2 + 5); z1 = z + up*3;
+    hull() { translate([x0, z]) circle(r = 2.2); translate([x1, z1]) circle(r = 1.8); }
+    for (a = [-35, 0, 35]) {
+        d = [s*cos(a + up*25), sin(a + up*25)];
+        hull() { translate([x1, z1]) circle(r = 1.2); translate([x1 + 4*d[0], z1 + 4*d[1]]) circle(r = 1.0); }
+    }
+}
+module lizard_shell() {
+    difference() {
+        union() {
+            body();
+            xz_plate(et) {
+                for (s = [-1, 1]) { foot_2d(s, ol - 12, 1); foot_2d(s, 12, -1); }
+                // curly tail from the bottom left
+                chain([[-(ow/2 - 4), 3], [-(ow/2 + 2), 1.5], [-(ow/2 + 9), 3], [-(ow/2 + 12), 9], [-(ow/2 + 10), 15], [-(ow/2 + 5), 16]],
+                      [2.8, 2.6, 2.3, 2.0, 1.8, 1.6]);
+                translate([-(ow/2 + 5), 16]) circle(r = 3.6);
+            }
+        }
+        shell_cuts();
+        keyring_hole(-(ow/2 + 5), 16);
+    }
+    nubs();
+}
+
 if (part == "cat_shell") cat_shell();
 else if (part == "dragon_shell") dragon_shell();
 else if (part == "dino_shell") dino_shell();
 else if (part == "robot_shell") robot_shell();
+else if (part == "axolotl_shell") axolotl_shell();
+else if (part == "lizard_shell") lizard_shell();
 else if (part == "shell_plain") shell(false);
 else if (part == "fit_test") fit_test();
