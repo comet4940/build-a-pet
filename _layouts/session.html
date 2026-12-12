@@ -17,16 +17,14 @@ layout: default
 <p><small>Full lesson in the <a href="{{ '/downloads/teacher-guide.pdf' | relative_url }}">teacher's guide</a> · mission page in the <a href="{{ '/downloads/linkcat-workbook.pdf' | relative_url }}">workbook</a></small></p>
 </section>
 
+{% if page.status == "posted" %}
 <section class="recap">
 <h2>Linkcat's recap</h2>
-{% if page.status == "posted" %}
   {% if page.date %}<p><small>{{ page.date | date: "%B %-d, %Y" }}</small></p>{% endif %}
   {{ content }}
   {% if page.photos %}<div class="gallery">{% for p in page.photos %}<img src="{{ p | relative_url }}" alt="Session {{ page.session }} build photo {{ forloop.index }}" loading="lazy">{% endfor %}</div>{% endif %}
-{% else %}
-  <p class="note">Linkcat hasn't written this recap yet. Check back soon!</p>
-{% endif %}
 </section>
+{% endif %}
 
 {% assign prev = page.session | minus: 1 %}{% assign next = page.session | plus: 1 %}
 <div class="pager">

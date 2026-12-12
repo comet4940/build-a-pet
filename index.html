@@ -28,7 +28,7 @@ layout: default
 {% for s in site.sessions %}{% if s.part == pn %}
 <li class="{{ s.status }}"><span class="n">Session {{ s.session }}</span>
 <a class="t" href="{{ s.url | relative_url }}">{{ s.title }}</a>
-<span class="m">{{ s.mission }}</span>{% unless s.status == "posted" %} <span class="soon">coming soon</span>{% endunless %}</li>
+<span class="m">{{ s.mission }}</span>{% if s.status == "posted" %} <span class="soon">recap ✓</span>{% endif %}</li>
 {% endif %}{% endfor %}
 </ul>
 {% endfor %}
