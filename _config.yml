@@ -1,0 +1,13 @@
+title: Build-a-Pet
+description: A parent-and-kid electronics project. Invent a pocket cat, code its brain, 3D print its body. All blocks, no soldering.
+author: Linkcat & Comet
+baseurl: "/build-a-pet"   # must match your GitHub repo name
+url: ""
+collections:
+  sessions:
+    output: true
+    permalink: /sessions/:name/
+defaults:
+  - scope: {type: sessions}
+    values: {layout: session}
+exclude: [README.md]

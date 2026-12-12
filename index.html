@@ -1,0 +1,45 @@
+---
+layout: default
+---
+<section class="hero">
+<div>
+<p class="kicker">An electronics project for a parent and a kid</p>
+<h1>Build-a-Pet</h1>
+<p class="lede">Linkcat and Comet invented a pocket cat, coded its brain and 3D printed its body. 12 sessions, about an hour each. All drag-and-drop blocks, no soldering.</p>
+<p>This is our build log. Every session gets a recap written by Linkcat, and everything we used is free to download below, so you can build one too.</p>
+</div>
+<img src="{{ '/assets/cat_preview.png' | relative_url }}" alt="3D model of the cat shell">
+</section>
+
+<h2>What you need</h2>
+<table>
+<tr><th>Part</th><th>About</th><th>Notes</th></tr>
+<tr><td>M5StickC Plus SE</td><td>$30</td><td>The tiny computer: screen, 2 buttons, buzzer, mic, clock and battery in one</td></tr>
+<tr><td>USB-C data cable</td><td>$10</td><td>Must carry data, not just charge</td></tr>
+<tr><td>Cat shell</td><td>Free if you print at a library or tool library</td><td>PLA, about 1.5 hours to print</td></tr>
+<tr><td>UiFlow2 and Tinkercad</td><td>Free</td><td>Block coding and 3D design, in the browser</td></tr>
+</table>
+
+<h2 id="sessions">The 12 sessions</h2>
+{% assign parts = "Bring it to life|Make it yours" | split: "|" %}
+{% for part in parts %}{% assign pn = forloop.index %}
+<h3>Part {{ pn }} · {{ part }}</h3>
+<ul class="cards">
+{% for s in site.sessions %}{% if s.part == pn %}
+<li class="{{ s.status }}"><span class="n">Session {{ s.session }}</span>
+<a class="t" href="{{ s.url | relative_url }}">{{ s.title }}</a>
+<span class="m">{{ s.mission }}</span>{% unless s.status == "posted" %} <span class="soon">coming soon</span>{% endunless %}</li>
+{% endif %}{% endfor %}
+</ul>
+{% endfor %}
+
+<h2 id="downloads">Downloads</h2>
+<table class="dl">
+<tr><td><a href="{{ '/downloads/teacher-guide.pdf' | relative_url }}">Teacher's guide (PDF)</a></td><td>For the grown-up. A full lesson plan for each session, with what to say, what to prep, and fixes for when you get stuck.</td></tr>
+<tr><td><a href="{{ '/downloads/linkcat-workbook.pdf' | relative_url }}">Inventor workbook (PDF)</a></td><td>For the kid. One mission page per session. Print it and keep it in a binder.</td></tr>
+<tr><td><a href="{{ '/downloads/3d/fit_tests_plate.stl' | relative_url }}">Fit test plate (STL)</a></td><td>Print this first. Three test pieces with tight, middle and loose gaps, so you can see which one your printer gets right.</td></tr>
+<tr><td><a href="{{ '/downloads/3d/cat_shell.stl' | relative_url }}">Cat shell (STL)</a></td><td>The cat body. Back face down, no supports, add a brim.</td></tr>
+<tr><td><a href="{{ '/downloads/3d/shell_plain.stl' | relative_url }}">Plain shell (STL)</a></td><td>A blank body to remix into your own design in Tinkercad.</td></tr>
+<tr><td><a href="{{ '/downloads/3d/build_a_pet_shell.scad' | relative_url }}">Shell source (OpenSCAD)</a></td><td>Change the gap size or the shape yourself. The single fit tests are in <code>/downloads/3d/</code> too.</td></tr>
+</table>
+<p><small>Tip: if you don't have a printer, many public libraries and tool libraries will print these for free or very cheaply.</small></p>

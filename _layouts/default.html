@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title><meta name="description" content="{{ page.mission | default: site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}"></head><body>
+<header class="site"><div class="wrap"><a href="{{ '/' | relative_url }}">🐱 Build-a-Pet</a><nav><a href="{{ '/#sessions' | relative_url }}">Sessions</a><a href="{{ '/#downloads' | relative_url }}">Downloads</a></nav></div></header>
+<main class="wrap">{{ content }}</main>
+<footer><div class="wrap">Made by {{ site.author }}. Free for personal and classroom use under <a href="{{ '/LICENSE' | relative_url }}">CC BY-NC-SA 4.0</a>. M5Stack and UiFlow are trademarks of their owners; this project isn't affiliated with them.</div></footer>
+</body></html>

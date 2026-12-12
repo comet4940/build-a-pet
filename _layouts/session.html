@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<p class="kicker">Session {{ page.session }} · Part {{ page.part }}</p>
+<h1>{{ page.title }}</h1>
+<p class="lede">Mission: {{ page.mission }}</p>
+{% if page.date %}<p><small>{{ page.date | date: "%B %-d, %Y" }} · by Linkcat</small></p>{% endif %}
+{% if page.status == "posted" %}
+  {% if page.photo %}<img class="post-photo" src="{{ page.photo | relative_url }}" alt="Session {{ page.session }} build photo">{% endif %}
+  {{ content }}
+{% else %}
+  <p class="note">Linkcat hasn't written this recap yet. Check back soon!</p>
+{% endif %}
+{% assign prev = page.session | minus: 1 %}{% assign next = page.session | plus: 1 %}
+<div class="pager">
+<span>{% for s in site.sessions %}{% if s.session == prev %}<a href="{{ s.url | relative_url }}">← Session {{ prev }}</a>{% endif %}{% endfor %}</span>
+<span>{% for s in site.sessions %}{% if s.session == next %}<a href="{{ s.url | relative_url }}">Session {{ next }} →</a>{% endif %}{% endfor %}</span>
+</div>
