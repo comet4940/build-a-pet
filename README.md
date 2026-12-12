@@ -11,7 +11,7 @@ The build log for our parent-and-kid electronics project. It's a Jekyll site tha
 ## Linkcat: how to post a recap
 1. On GitHub, open the `_sessions` folder and click your session, like `01-hello-board.md`.
 2. Click the ✏️ pencil to edit.
-3. At the top, change `status: upcoming` to `status: posted` and fill in `date:`.
+3. At the top, change `status: upcoming` to `status: posted`. On the `# date:` line, delete the `# ` at the start and put in the real date.
 4. Replace the sample sentences under each heading with your own words.
 5. Optional photo: upload it to `assets/photos/` (**hands and the pet only, no faces**), then set `photo: /assets/photos/s01.jpg`.
 6. Click **Commit changes**. The site updates in about a minute.
