@@ -1,5 +1,5 @@
 title: Build-a-Pet
-description: A parent-and-kid electronics project. Invent a pocket cat, code its brain, 3D print its body. All blocks, no soldering.
+description: A parent-and-kid electronics project. Invent a pocket pet, code its brain, 3D print its body. All blocks, no soldering.
 author: Linkcat & Comet
 baseurl: "/build-a-pet"   # must match your GitHub repo name
 url: ""
