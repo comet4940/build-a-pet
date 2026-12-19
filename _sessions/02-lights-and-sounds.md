@@ -27,6 +27,7 @@ status: posted
 date: 2026-12-19
 photos:            # optional: add lines like  - /assets/photos/s02-1.jpg  (hands and the pet only, no faces!)
   - /assets/photos/s02-1.png
+  - /assets/photos/s02-2.png
 ---
 
 ## What we made today
