@@ -24,19 +24,23 @@ words:
   - "label"
 
 # ---- Linkcat fills in below ----
-status: upcoming   # Linkcat: change this to posted when your recap is done
-# date: 2026-12-19   # Linkcat: when you post, delete the "# " at the start and put the day you did the session
-photos:            # optional: add lines like  - /assets/photos/s01-1.jpg  (hands and the pet only, no faces!)
+status: posted
+date: 2026-12-19
+photos:            # optional: add lines like  - /assets/photos/s01-3.jpg  (hands and the pet only, no faces!)
+  - /assets/photos/s01-1.png
+  - /assets/photos/s01-2.jpg
 ---
 
 ## What we made today
 
-Write 2 or 3 sentences here.
+- MOOTLAND ad
+- Labels and button events
 
 ## What went wrong (and how we fixed it)
 
-Bugs are the best part of the story.
+- Nothing for this session
 
 ## Tip for another kid
 
-One thing you wish you knew before you started.
+- Don’t get distracted by all the other things in the label maker.
+- Have fun with it.
