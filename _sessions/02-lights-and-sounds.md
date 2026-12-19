@@ -23,19 +23,21 @@ words:
   - "tone"
 
 # ---- Linkcat fills in below ----
-status: upcoming   # Linkcat: change this to posted when your recap is done
-# date: 2026-12-19   # Linkcat: when you post, delete the "# " at the start and put the day you did the session
+status: posted
+date: 2026-12-19
 photos:            # optional: add lines like  - /assets/photos/s02-1.jpg  (hands and the pet only, no faces!)
+  - /assets/photos/s02-1.png
 ---
 
 ## What we made today
 
-Write 2 or 3 sentences here.
+- Programmed LEDs
+- The Happy, Hungry, and Sleepy sounds
 
 ## What went wrong (and how we fixed it)
 
-Bugs are the best part of the story.
+- We didn’t know how to have the LEDs blink. So we fixed it using the sleep for ( ) seconds command.
 
 ## Tip for another kid
 
-One thing you wish you knew before you started.
+- Don’t get hung up on creating the LED functions.
