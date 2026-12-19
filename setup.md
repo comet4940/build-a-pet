@@ -103,6 +103,19 @@ Good to know:
 - **Run is temporary.** The program runs until the board restarts. **Download** saves it onto the board for good. You'll use Download once there's a pet worth keeping.
 - **Running an empty project gives a blank screen.** That's normal, not broken.
 
+## Gotchas in the editor
+
+Small things that tripped us up once the board was running:
+
+- **Buttons do nothing.** In the green **Loop** block, the **Update button, touch, etc.** toggle must say **Update**, not "No Update." Long **sleep** blocks inside Loop also make buttons feel slow, because the board only checks them between waits.
+- **A label shows its own name**, like "label2". Every label starts with its name as its text. Set its text in **Setup**, or change it in the label's settings.
+- **A variable "doesn't work" on the first press.** Variables start empty, not at 0. Give each one a starting value in **Setup**, like **set counter to 0**.
+- **Changing a variable doesn't change the screen.** Add a **Set label text** block after the change to show the new value.
+- **Old stuff stays on the screen after Run.** Run doesn't fully restart the board, so leftovers from an earlier program can keep drawing. Unplug the board, plug it back in, and Run again.
+- **A label says "error" in red.** That's a **Label+**, which loads its text from a web address. With no address, it shows "error." Use a plain **Label** instead.
+- **The red LED isn't in the hardware list.** It's on **pin 10**, which isn't in the pin dropdown. Drag a number block from **Math** onto the pin slot and type 10, with mode **OUT**. The LED works backwards: **False (0) turns it on**, and True (1) turns it off. Session 2's teacher notes show how to wrap this in friendly **LED On** and **LED Off** blocks.
+- **Only the last note of a tune plays.** The buzzer starts a note and moves straight on. Put a **sleep** a little longer than each note between notes.
+
 ## Adding pictures
 
 You'll need this in session 3, when your kid draws their pet. The picture showed in UiFlow2's preview but not on our board until we sent the file over USB.
