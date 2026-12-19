@@ -22,6 +22,7 @@ layout: default
 <h2>Linkcat's recap</h2>
   {% if page.date %}<p><small>{{ page.date | date: "%B %-d, %Y" }}</small></p>{% endif %}
   {{ content }}
+  {% if page.videos %}<div class="videos">{% for v in page.videos %}<video controls playsinline preload="metadata" src="{{ v | relative_url }}"></video>{% endfor %}</div>{% endif %}
   {% if page.photos %}<div class="gallery">{% for p in page.photos %}<img src="{{ p | relative_url }}" alt="Session {{ page.session }} build photo {{ forloop.index }}" loading="lazy">{% endfor %}</div>{% endif %}
 </section>
 {% endif %}

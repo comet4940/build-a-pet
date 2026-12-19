@@ -28,6 +28,9 @@ date: 2026-12-19
 photos:            # optional: add lines like  - /assets/photos/s02-1.jpg  (hands and the pet only, no faces!)
   - /assets/photos/s02-1.png
   - /assets/photos/s02-2.png
+  - /assets/photos/s02-3.jpg
+videos:            # optional: short clips, like  - /assets/photos/s02-sounds.mp4
+  - /assets/photos/s02-sounds.mp4
 ---
 
 ## What we made today
