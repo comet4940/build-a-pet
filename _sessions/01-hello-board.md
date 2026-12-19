@@ -26,8 +26,9 @@ words:
 # ---- Linkcat fills in below ----
 status: upcoming   # Linkcat: change this to posted when your recap is done
 # date: 2026-12-19   # Linkcat: when you post, delete the "# " at the start and put the day you did the session
-photos:            # optional: add lines like  - /assets/photos/s01-2.jpg  (hands and the pet only, no faces!)
+photos:            # optional: add lines like  - /assets/photos/s01-3.jpg  (hands and the pet only, no faces!)
   - /assets/photos/s01-1.png
+  - /assets/photos/s01-2.jpg
 ---
 
 ## What we made today
