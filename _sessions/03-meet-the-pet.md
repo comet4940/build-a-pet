@@ -22,19 +22,27 @@ words:
   - "resolution"
 
 # ---- Linkcat fills in below ----
-status: upcoming   # Linkcat: change this to posted when your recap is done
-# date: 2026-12-19   # Linkcat: when you post, delete the "# " at the start and put the day you did the session
+status: posted
+date: 2026-12-24
 photos:            # optional: add lines like  - /assets/photos/s03-1.jpg  (hands and the pet only, no faces!)
+  - /assets/photos/s03-1-happy.png
+  - /assets/photos/s03-2-unimpressed.png
+  - /assets/photos/s03-3-hungy.png
+  - /assets/photos/s03-4-demonic.png
+  - /assets/photos/s03-5-schleepy.png
+  - /assets/photos/s03-6-worksheet.jpg
+videos:            # optional: short clips, like  - /assets/photos/s03-faces.mp4
 ---
 
 ## What we made today
 
-Write 2 or 3 sentences here.
+- Pixel images for the Happy, Hungry, Sleepy, Unimpressed, and Demonic faces of Mootoo
+- Changed faces for Mootoo with assigned buttons
 
 ## What went wrong (and how we fixed it)
 
-Bugs are the best part of the story.
+- Piskel did not work, so we made a [Pixel Maker]({{ '/pixel-maker/' | relative_url }}) for the pet faces.
 
 ## Tip for another kid
 
-One thing you wish you knew before you started.
+- Don’t draw the pixel images, make them on the [Pixel Maker]({{ '/pixel-maker/' | relative_url }}).
