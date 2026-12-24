@@ -31,7 +31,9 @@ photos:            # optional: add lines like  - /assets/photos/s03-1.jpg  (hand
   - /assets/photos/s03-4-demonic.png
   - /assets/photos/s03-5-schleepy.png
   - /assets/photos/s03-6-worksheet.jpg
+  - /assets/photos/s03-7-code.png
 videos:            # optional: short clips, like  - /assets/photos/s03-faces.mp4
+  - /assets/photos/s03-faces.mp4
 ---
 
 ## What we made today
