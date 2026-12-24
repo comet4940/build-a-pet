@@ -8,14 +8,14 @@ big_idea: "Screens are made of pixels"
 steps:
   - "Finish your Pet Card"
   - "Draw 3 faces on the grids below"
-  - "Make them in Piskel"
+  - "Make them in the Pixel pet maker"
   - "Put them on the board"
   - "Switch faces with the buttons"
 need:
   - "Workbook: Pet Card and Mission 3"
   - "Colored pencils"
   - "A magnifying glass or phone camera"
-  - "Laptop with Piskel (piskelapp.com)"
+  - "Laptop with the Pixel pet maker"
 words:
   - "pixel"
   - "sprite"
