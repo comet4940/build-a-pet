@@ -13,7 +13,7 @@ steps:
   - "Test it with the secret combo"
 need:
   - "Board"
-  - "Piskel"
+  - "Pixel pet maker"
   - "Pet Card"
   - "Workbook: Mission 10"
 words:

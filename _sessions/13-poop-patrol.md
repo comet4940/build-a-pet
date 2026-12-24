@@ -14,7 +14,7 @@ steps:
   - "A + B gives medicine"
 need:
   - "Board in its 3D shell"
-  - "Piskel"
+  - "Pixel pet maker"
   - "Workbook: Bonus mission"
 words:
   - "counter"
