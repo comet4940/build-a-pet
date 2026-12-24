@@ -27,3 +27,4 @@ blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--teal);bac
 
 .moo-count{font-weight:700;margin:0 0 8px}
 @media(max-width:600px){header.site nav{width:100%;gap:6px 16px}}
+.moo-num{color:#D9661A;font-family:Fredoka,system-ui,sans-serif;font-size:1.25em}
