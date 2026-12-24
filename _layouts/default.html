@@ -10,13 +10,15 @@
 <script>
 fetch('https://buildapet.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():null).then(d=>{
   if(!d||!d.count)return;
-  const n=d.count,lines=[
-    `Mootoo has been unimpressed by ${n} visitors so far.`,
-    `${n} humans have stopped by. Mootoo is still not impressed.`,
-    `Visitors so far: ${n}. Mootoo's reaction: meh.`
+  const lines=[
+    ['Mootoo has been unimpressed ',' times so far.'],
+    ['',' visits so far. Mootoo is still not impressed.'],
+    ["Visits so far: ",". Mootoo's reaction: meh."]
   ];
-  const el=document.getElementById('moo-count');
-  el.textContent=lines[Math.floor(Math.random()*lines.length)];el.hidden=false;
+  const [a,b]=lines[Math.floor(Math.random()*lines.length)];
+  const el=document.getElementById('moo-count'),num=document.createElement('span');
+  num.className='moo-num';num.textContent=d.count;
+  el.append(a,num,b);el.hidden=false;
 }).catch(()=>{});
 </script>
 </body></html>
